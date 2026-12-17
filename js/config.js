@@ -58,7 +58,8 @@ export const TILESETS = [
 //                     in the browser console ("[KML legend] ..."), e.g.
 //                     { "Polygon fill #ff000080 outline none": "Plot boundary" }
 export const KML_DATASETS = [
-    { name: "Oxagon", assetId: 6195061, styleLabels: {} }
+    { name: "Oxagon", assetId: 6195061, styleLabels: {} },
+    { name: "Saadiyat", assetId: 6262313, styleLabels:{}}
 ];
 
 // ---------------------------------------------------------------------
