@@ -16,7 +16,7 @@ import { joinParts, formatVolume } from "./utils.js";
 // account (Access Tokens), limit it to the assets below and to the
 // URL(s) where this viewer is hosted.
 export const CESIUM_ION_TOKEN =
-    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6IktxZXc0WHVLZ1U2V05ReHMiLCJqdGkiOiJiMzE5MjQ2MC02OTkxLTRlOTctOTU2OS0wYTE3ZDQ2Y2E1YTQiLCJpZCI6MTg1MzUyLCJzdWIiOiJTaGFzaGFuay1JcHBhZ3VudGEiLCJpc3MiOiJodHRwczovL2FwaS5jZXNpdW0uY29tIiwiYXVkIjoiQWNjZXNzIHRva2VuIiwiaWF0IjoxNzk3NDkzNTE1fQ.jm9PEE-VzZSvgqE95bRhnskxnRJCqx1guQUGfgZjjvk";
+    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJmYTk3MGNmYy0xOTM3LTQ3NDctYjNmOS1jNTRmMmNiMTMyNWEiLCJpZCI6MTg1MzUyLCJpYXQiOjE3MDI5OTc5OTh9.ugcyQ7GxmVYUf1r9tYRs9oQH2-_WluiNUCyCX43agHo";
 
 // ---------------------------------------------------------------------
 // 2. BASE MAP
